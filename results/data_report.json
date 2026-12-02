@@ -1,0 +1,59 @@
+{
+  "train": {
+    "n_samples": 60000,
+    "shape": [
+      28,
+      28
+    ],
+    "dtype": "uint8",
+    "pixel_min": 0,
+    "pixel_max": 255,
+    "pixel_mean": 0.1306604762738429,
+    "pixel_std": 0.30810780385646264,
+    "fraction_nonzero_pixels": 0.19120229591836735,
+    "n_missing": 0,
+    "n_blank_images": 0,
+    "n_duplicate_images": 0,
+    "class_counts": {
+      "0": 5923,
+      "1": 6742,
+      "2": 5958,
+      "3": 6131,
+      "4": 5842,
+      "5": 5421,
+      "6": 5918,
+      "7": 6265,
+      "8": 5851,
+      "9": 5949
+    }
+  },
+  "test": {
+    "n_samples": 10000,
+    "shape": [
+      28,
+      28
+    ],
+    "dtype": "uint8",
+    "pixel_min": 0,
+    "pixel_max": 255,
+    "pixel_mean": 0.13251460584233693,
+    "pixel_std": 0.310480247930535,
+    "fraction_nonzero_pixels": 0.1927575255102041,
+    "n_missing": 0,
+    "n_blank_images": 0,
+    "n_duplicate_images": 0,
+    "class_counts": {
+      "0": 980,
+      "1": 1135,
+      "2": 1032,
+      "3": 1010,
+      "4": 982,
+      "5": 892,
+      "6": 958,
+      "7": 1028,
+      "8": 974,
+      "9": 1009
+    }
+  },
+  "preprocessing": "piksel / 255.0 -> opseg [0, 1], oblik (N, 1, 28, 28)"
+}
