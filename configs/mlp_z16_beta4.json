@@ -1,0 +1,1 @@
+{"name": "mlp_z16_beta4", "model": "mlp", "hidden_dims": [512, 256], "latent_dim": 16, "beta": 4.0, "lr": 0.001, "batch_size": 128, "epochs": 20}
