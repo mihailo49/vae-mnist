@@ -1,0 +1,1 @@
+{"name": "conv_z16", "model": "conv", "channels": [32, 64], "latent_dim": 16, "beta": 1.0, "lr": 0.001, "batch_size": 128, "epochs": 20}
