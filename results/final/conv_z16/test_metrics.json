@@ -1,0 +1,8 @@
+{
+  "config": "conv_z16",
+  "test_neg_elbo": 99.57901065673828,
+  "test_recon": 75.33637272949218,
+  "test_kl": 24.242637927246093,
+  "train_time_s": 1119.425861900032,
+  "inference_ms_per_sample": 0.29191375999944286
+}
